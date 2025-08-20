@@ -1,0 +1,23 @@
+#email {
+  padding: 50px;
+  margin-top: 50px;
+  width: 500px;
+  text-align: center;
+  box-sizing: border-box;
+  border: 2px solid black;
+}
+
+#confidential, #top-secret {
+  display: inline-block;
+  transform: rotate(20deg);
+  margin-left: 5px;
+  padding: 5px;
+  color: red;
+  border: 3px solid red;
+  font-size: 30px;
+
+}
+
+.blurred {
+  filter: blur(3px);
+}
